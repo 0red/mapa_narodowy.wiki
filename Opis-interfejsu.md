@@ -43,7 +43,7 @@ Panel mapy składa się z następujących komponentów:
 1. Informacja o licencji wyświetlanego podkładu mapy 
 1. Graficzny wskaźnik [skali](#skala-mapy) na mapie
 
-[[powrót na górę strony]](#)
+[[Powrót na górę strony]](#) [Powrót do Panel mapy](#panel-mapy)
 
 
 ## Obszar wizualizacji mapy
@@ -123,10 +123,10 @@ Możliwe do wyboru są następujące opcje:
 
 
 
-[[Powrót na górę strony]](#)
+[[Powrót na górę strony]](#) [Powrót do Panel konfiguracji mapy](#panel-konfiguracji-mapy)
 
 # Panel danych
 
 W tym miejscu pokazywane są dane o wybranym w [Obszarze wizualizacji mapy](#obszar-wizualizacji-mapy) obiekcie.
 
-[[Powrót na górę strony]](#)
+[[Powrót na górę strony]](#) [Powrót do Panel danych](#panel-danych)
