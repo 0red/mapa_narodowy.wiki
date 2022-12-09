@@ -105,7 +105,7 @@ Możliwe do wyboru są następujące opcje:
 
  **Clear ALL** służy do szybkiego wyłączania wszystkich wyświetlanych opcji.
 
-| Pole | Opis | Uwaga |
+| Ustawienie| Opis | Uwaga |
 |:----------:|:-------------|:----|
 | GSM-R | wskazuje na obszar planowanego zapewnienia zasięgu na potrzeby usług głosowych | (Załącznik 1 do OPZ) |
 | ETCS | wskazuje na obszar planowanego zapewnienia zasięgu na potrzeby ETCSv2 | (Załącznik 9 do OPZ) |
