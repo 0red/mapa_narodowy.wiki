@@ -36,7 +36,7 @@ Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3):
 | Minimum Zoom for Backbone | Minimalny zoom aby pokazać przebieg sieci szkieletowej |
 | Minimum Zoom for Aggregation | Minimalny zoom aby pokazać przebieg sieci agregacyjnej |
 | Minimum Zoom for Access Loop | Minimalny zoom aby pokazać przebieg sieci dostępowej |
-| Minimum Zoom for OTK/FO details | Miminalny zoom wskazujące szczegółowe pokazywanie przebiegu pętli w postaci odcinków "równoległych" (a nie krzywych) |
+| Minimum Zoom for OTK/FO details | Miminalny zoom wskazujące szczegółowe pokazywanie przebiegu pętli w postaci odcinków "równoległych" (a nie krzywych). Może być użyte do sprawdzenia potencjalnego wpływu braku danego łącza na zaprojektowane pętle optyczne. |
 
 Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**.
 
