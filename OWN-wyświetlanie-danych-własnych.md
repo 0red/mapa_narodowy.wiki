@@ -45,6 +45,11 @@
 |:----------:|:-------------:|:----|
 | color |  |  |
 
+Wartości koloru powinny być zgodne z możliwościami wyświetlania standardy HTML. Pomocne mogą być następujące strony:
+* [https://www.w3schools.com/colors/colors_picker.asp](https://www.w3schools.com/colors/colors_picker.asp)
+* [https://www.w3.org/wiki/CSS/Properties/color/keywords](https://www.w3.org/wiki/CSS/Properties/color/keywords)
+* [https://htmlcolorcodes.com/](https://htmlcolorcodes.com/)
+* [https://www.rapidtables.com/web/color/html-color-codes.html](https://www.rapidtables.com/web/color/html-color-codes.html)
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
