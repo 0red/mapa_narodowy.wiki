@@ -119,6 +119,7 @@ Możliwe do wyboru są następujące opcje:
 | SILK:Linie | wizualizuje przebieg linii kolejowych | na podstawie danych z systemu SILK |
 | SILK:Posterunki | wizualizuje lokalizacje posterunków kolejowych | na podstawie danych z systemu SILK |
 | [OWN](wiki/OWN---wyświetlanie-danych-własnych) | Wyświetlanie samodzielnie przygotowanych danych | |
+| [Różne](wiki/Wizualizacja-danych-pre-przygotowanych) | Wizualizacja innycg pre-przygotowanych danych | |
 
 
 
