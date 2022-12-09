@@ -14,7 +14,7 @@ Do najważniejszych opcji należą:
   * Exit Application - wyjście z programu (zamknięcie aplikacji)
 * Update 
   * Reload - ponownie uruchamia aplikację
-  * Perform Update and restart - wymusza próbę wyszukania aktualizacji ponownie uruchamia aplikację
+  * Perform Update and restart - wymusza próbę [wyszukania aktualizacji danych aplikacji](wiki/Instalacja-i-uruchomienie-programu#aktualizacja-danych) oraz w przypadku pomyślnego uaktualnienia **ponownie uruchamia aplikację**
   * Restart without update - ponownie uruchamia aplikację bez pobranych aktualizacji
   * delete files and exit - kasuje plik aktualizacji i zamyka aplikację
 * Navigate
