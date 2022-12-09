@@ -57,10 +57,12 @@ Wartości koloru powinny być zgodne z możliwościami wyświetlania standardy H
 ## Ustawienia sposobu rysowania
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| opis |  |  |
-| weight |  |  |
-| offset |  |  |
-| opacity |  |  |
+| opis |  | Opis pojawiający się w dymku (w html - aby przejść do nowej linii naleźy uzyć `<br/>`) |
+| weight |  | Grubość linii |
+| offset |  | Przesunięcie w punktach - przy liniach równoległych, aby można było obok siebie wyświetlać różne dane |
+| opacity | 0.0-1.0 | Określa poziom preźroczycztości (0 nie widać - 1 całkowicie NIEprzeźroczyste |
+| etap | 0-5 | Wskazuje etap (obsolete) |
+
 
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
