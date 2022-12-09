@@ -1,4 +1,9 @@
-ww
+# Opis możliwość wyświetlania własnych danych
+
+
+[[Powrót na górę strony]](#)
+
+# Możliwe parametry
 
 ## Rysowanie punktu
 | Parametr | Wartość | Opis|
@@ -7,6 +12,10 @@ ww
 | lat | 52.2297700 lub [52°13′47.0″N](https://dateandtime.info/pl/citycoordinates.php?id=756135) | Szerokość geograficzna ([Latitude](https://en.wikipedia.org/wiki/Latitude)) Przedział: -90 - +90 (90S - 90N)  |
 | lon | 21.0117800 lub [21°00′42.0″E](https://dateandtime.info/pl/citycoordinates.php?id=756135)| Długość geograficzna ([Longitude](https://en.wikipedia.org/wiki/Longitude)) Przedział: -180 - +180 (90W - 90E) |
 
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+
 ## Rysowanie szlaku kolejowego
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
@@ -14,6 +23,8 @@ ww
 | km_od | -1.303 | Początek pikietażu dla odcinka do wyświetlenia |
 | km_do | 5.432 | Koniec pikietażu dla odcinka do wyświetlenia |
 
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
 ## Rysowanie linii prostej
 | Parametr | Wartość | Opis|
@@ -26,10 +37,17 @@ ww
 | lon2 | Patrz opis lon [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (długość geograficzna) punktu początkowego. lat2,lon2 występują wspólnie. |
 
 
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+
 ## Ustawienia kolorów
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
 | color |  |  |
+
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
 
 ## Ustawienia sposobu rysowania
 | Parametr | Wartość | Opis|
@@ -40,6 +58,4 @@ ww
 | opacity |  |  |
 
 
-
-
-[[Powrót na górę strony]](#)
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
