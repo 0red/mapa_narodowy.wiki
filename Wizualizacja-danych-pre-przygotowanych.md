@@ -13,7 +13,7 @@ Aby skorzystać z opcji wizualizacji pre-przygotowanych danych należy
 6. Przywrócenie ustawień standardowych poprzez kliknięcie klawisz **Drop/Default**
 7. Zatwierdzenie wyboru poprzez kliknięcie przycisku **Save**
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 # Opis pre-przygotowanych wizualizacji
@@ -40,7 +40,7 @@ Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3):
 
 Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**.
 
-[Powrót na górę strony](#)  
+[[Powrót na górę strony]](#)  
 
 ***
 
@@ -52,27 +52,28 @@ Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**.
 | OSZ | Obiekty SZkieletowe |
 | OR | Obiekty Radiowe |
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
+
 ***
 
 ## Obiekty posiadające zasilanie##
 **OR with power** pokazuje wybudowane obiekty - na podstawie wypełnienia pola **prad_na_obiekcie_275_wyk**.
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
 ## Obiekty High Power Solution ##
 Pokazuje planowane (2021) obiekty z **High Power Solution**.
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
 ## Obiekty planowane pod kolokację ##
 **Colocation sites (temporary approved 2021-12-01)** obiekty zgodne z pismem sygn. IRR6/2.2233.3819.2021.IRR-00828-I z dnia 1 grudnia 2021 roku wyrażającym zgodę na kolokacje.
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -87,7 +88,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 | R | **R**oboty rozpoczęte |
 | ? | inny niezdefiniowany status |
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -100,7 +101,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 
 
  
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -109,7 +110,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 **Wpływ legacy ** - pokazuje odcinki linii, na których potencjalnie wpływ radiowy mogą mieć istniejące instalacje GSM-R.
 
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -131,7 +132,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 | OR | Filtruje obiekty radiowe | | 
 
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -139,7 +140,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 
 **Zakłócenia vel Roszczenia** - na podstawie HRF
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -149,4 +150,4 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 * **OR withOUT CWE** pokazuje OR, które nie zostały przypisane do obszarów CWE (a występują w raporcie Customer)
 
 
-[Powrót na górę strony](#)
+[[Powrót na górę strony]](#)
