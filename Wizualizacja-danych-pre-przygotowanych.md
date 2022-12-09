@@ -1,4 +1,4 @@
-# Nawigacja w opcji różne
+# Nawigacja w opcji **Różne**
 ![image](https://user-images.githubusercontent.com/11916804/206758345-e40dcb23-1ca5-4239-ae28-e10975064954.png)
 1. Obszar wyboru aktywacji oraz kolejności wyświetlania opcji
 2. Klawisz przywracania ustawień początkowych oraz obszar kasowania opcji
