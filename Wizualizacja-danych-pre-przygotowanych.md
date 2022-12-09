@@ -1,2 +1,2 @@
 Różne
-[sss](wiki/Wizualizacja-danych-pre-przygotowanych)
+[sss](wiki/wizualizacja-danych-pre-przygotowanych)
