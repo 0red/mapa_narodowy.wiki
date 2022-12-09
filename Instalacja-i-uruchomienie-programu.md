@@ -8,6 +8,8 @@ W tym celu należy
 
 Aplikacja jest gotowa do uruchomienia
 
+***
+
 # Uruchomienie programu
 
 Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika w kroku [Instalacja-programu](../wiki/Instalacja-i-uruchomienie-programu#instalacja-programu). W tym celu należy uruchomić program klikając ikonkę.
@@ -19,18 +21,23 @@ Po uruchomieniu pojawi się monit o wpisanie hasła.
 
 Należy wpisać właściwe aktualne hasło do uruchomienia aplikacji, które zostanie przekazane wraz z dostępem do aplikacji.
 
-Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji.
+Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji. Opis interfejsu znajduje się na [stronie](wiki/Opis-interfejsu).
 
 ![image](https://user-images.githubusercontent.com/11916804/206703440-ddbd042b-a57a-47eb-a656-e8826501af50.png)
 
+
+***
+
 ## Uwagi odnośnie pierwszego uruchomienia
 Pierwsze uruchomienie może trwać dłużej ze względu na potrzebę utworzenia środowiska aplikacji.
+
+Po pierwszym uruchomieniu o ile użytkownik posiada uprawnienie do korzystania z aplikacji powinna nastąpić [aktualizacja danych](wiki/Instalacja-i-uruchomienie-programu/#aktualizacja-danych) aplikacji, które nie są dystrybuowane wraz z samą instalacją.
 
 ## Aktualizacja aplikacji
 W przypadku monitu odnośnie upłynięcia czasu działania aplikacji lub potrzeby jej aktualizacji należy pobrać aktualną wersję aplikacji zgodnie z punktem [Instalacja-programu](../wiki/Instalacja-i-uruchomienie-programu#instalacja-programu).
 
 ## Aktualizacja danych
-W przypadku monitu o dostępnej aktualizacji danych, w celu pracy na najbardziej aktualnych danych, należy zezwolić na aktualizację.
+W przypadku monitu o dostępnej aktualizacji danych, w celu pracy na najbardziej aktualnych dostępnych danych projektowych, należy zezwolić na aktualizację.
 
 Uwaga:
 1. Po aktualizacji danych nastąpi ponowne uruchomienie programu.
