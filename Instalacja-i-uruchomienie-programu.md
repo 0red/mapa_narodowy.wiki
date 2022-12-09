@@ -12,7 +12,7 @@ Aplikacja jest gotowa do uruchomienia
 
 # Uruchomienie programu
 
-Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika w kroku [Instalacja-programu](../wiki/Instalacja-i-uruchomienie-programu#instalacja-programu). W tym celu należy uruchomić program klikając ikonkę.
+Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika w kroku [Instalacja-programu](Instalacja-i-uruchomienie-programu#instalacja-programu). W tym celu należy uruchomić program klikając ikonkę.
 ![image](https://user-images.githubusercontent.com/11916804/206702740-02219d35-fd9d-43e9-9e1c-f0b92b70175c.png)
 
 Po uruchomieniu pojawi się monit o wpisanie hasła. 
@@ -21,7 +21,7 @@ Po uruchomieniu pojawi się monit o wpisanie hasła.
 
 Należy wpisać właściwe aktualne hasło do uruchomienia aplikacji, które zostanie przekazane wraz z dostępem do aplikacji.
 
-Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji. Opis interfejsu znajduje się na [stronie](wiki/Opis-interfejsu).
+Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji. Opis interfejsu znajduje się na [stronie](Opis-interfejsu).
 
 **Uwaga! Proces tworzenia wirtualnego środowiska uruchomieniowego wraz z inicjalizacją danych może w zależności od możliwości komputera może zajmować trochę czasu.**
 
