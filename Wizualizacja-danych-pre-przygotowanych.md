@@ -16,7 +16,7 @@ Aby skorzystać z opcji wizualizacji pre-przygotowanych danych należy
 [Powrót na górę strony](#)
 
 ***
-* Opis pre-przygotowanych wizualizacji
+# Opis pre-przygotowanych wizualizacji
 
 ## Wizualizacja pętli optycznych 
 | Ustawienie | Opis | Uwaga |
@@ -29,7 +29,17 @@ Aby skorzystać z opcji wizualizacji pre-przygotowanych danych należy
 | ND | Węzły Dostępowe | pokazuje lokalizację węzłów dostępowych |
 
 Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3)
+| Ustawienie | Opis |
+|:----------:|:-------------|
+| Minimum Zoom for Backbone | Minimalny zoom aby pokazać przebieg sieci szkieletowej |
+| Minimum Zoom for Aggregation | Minimalny zoom aby pokazać przebieg sieci agregacyjnej |
+| Minimum Zoom for Access Loop | Minimalny zoom aby pokazać przebieg sieci dostępowej |
+| Minimum Zoom for OTK/FO details | Miminalny zoom wskazujące szczegółowe pokazywanie przebiegu pętli w postaci odcinków "równoległych" (a nie krzywych) |
+Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**
 
+[Powrót na górę strony](#)  
+
+***
 
 
 [Powrót na górę strony](#)
