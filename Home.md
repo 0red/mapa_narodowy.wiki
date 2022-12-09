@@ -1,1 +1,1 @@
-# Welcome to the JR MAPY wiki!
+# Welcome to the JR MAPA wiki!
