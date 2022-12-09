@@ -19,6 +19,8 @@ Aby skorzystać z opcji wizualizacji pre-przygotowanych danych należy
 # Opis pre-przygotowanych wizualizacji
 
 ## Wizualizacja pętli optycznych 
+**ION Loops** - pokazuje zakładany obecnie przebieg pętli optycznych ION. 
+
 | Ustawienie | Opis | Uwaga |
 |:----------:|:-------------|:----|
 | S | Szkielet | pokazuje przebieg pętli szkieletowych |
@@ -28,7 +30,7 @@ Aby skorzystać z opcji wizualizacji pre-przygotowanych danych należy
 | NA | Węzły Agregacyjne | pokazuje lokalizację węzłów agregacyjnych |
 | ND | Węzły Dostępowe | pokazuje lokalizację węzłów dostępowych |
 
-Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3)
+Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3):
 | Ustawienie | Opis |
 |:----------:|:-------------|
 | Minimum Zoom for Backbone | Minimalny zoom aby pokazać przebieg sieci szkieletowej |
@@ -36,14 +38,14 @@ Dla ustawień wizualizacji możliwe są dodatkowe ustawienia (3)
 | Minimum Zoom for Access Loop | Minimalny zoom aby pokazać przebieg sieci dostępowej |
 | Minimum Zoom for OTK/FO details | Miminalny zoom wskazujące szczegółowe pokazywanie przebiegu pętli w postaci odcinków "równoległych" (a nie krzywych) |
 
-Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**
+Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**.
 
 [Powrót na górę strony](#)  
 
 ***
 
 ## Obiekty wybudowane ##
-**Monuments errected** pokazuje wybudowane obiekty - na podstawie wypełnienia pola **montaz_wiezy_190_wyk**
+**Monuments errected** pokazuje wybudowane obiekty - na podstawie wypełnienia pola **montaz_wiezy_190_wyk**.
 
 | Ustawienie | Opis |
 |:----------:|:-------------|
@@ -54,36 +56,37 @@ Po dokonaniu wyboru należy potwierdzić przyciskiem **SET ION**
 ***
 
 ## Obiekty posiadające zasilanie##
-**OR with power** pokazuje wybudowane obiekty - na podstawie wypełnienia pola **prad_na_obiekcie_275_wyk**
+**OR with power** pokazuje wybudowane obiekty - na podstawie wypełnienia pola **prad_na_obiekcie_275_wyk**.
 
 [Powrót na górę strony](#)
 
 ***
 
 ## Obiekty High Power Solution ##
-Pokazuje planowane (2021) obiekty z **High Power Solution** 
+Pokazuje planowane (2021) obiekty z **High Power Solution**.
 
 [Powrót na górę strony](#)
 
 ***
 
 ## Obiekty planowane pod kolokację ##
-**Colocation sites (temporary approved 2021-12-01)** obiekty zgodne z pismem wyrażającym zgodę na kolokacje sygn IRR6/2.2233.3819.2021.IRR-00828-I z dnia 1 grudnia 2021 roku
+**Colocation sites (temporary approved 2021-12-01)** obiekty zgodne z pismem sygn. IRR6/2.2233.3819.2021.IRR-00828-I z dnia 1 grudnia 2021 roku wyrażającym zgodę na kolokacje.
 
 [Powrót na górę strony](#)
 
 ***
 
 ## Status realizacji kabli Optycznych ##
-**OTK status** wizualizuję status kabli optycznych - na podstawie oficjalnych **Raportów Tygodniowych**
+**OTK status** wizualizuję status kabli optycznych - na podstawie oficjalnych **Raportów Tygodniowych**.
 
 | Ustawienie | Opis |
 |:----------:|:-------------|
 | O | **O**dbiór częściowy |
 | K | **K**abel zamontowany, pomiary, gotowość |
-| Z | Roboty **z**akończone/próby |
+| Z | Roboty **Z**akończone, wykonane próby |
 | R | **R**oboty rozpoczęte |
 | ? | inny niezdefiniowany status |
+
 [Powrót na górę strony](#)
 
 ***
@@ -93,7 +96,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**
 
 | Ustawienie | Opis | Uwaga |
 |:----------:|:-------------|:----|
-| G | add existing GSM-R lines | pokazuje także istniejące na sieci PKP PLK linie GSM-R |
+| G | add existing GSM-R lines | pokazuje także istniejące na sieci PKP PLK linie GSM-R. |
 
 
  
@@ -103,7 +106,7 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**
 
 ## Odcinki linii z wpływem legacy ##
 
-**Wpływ legacy ** - pokazuje odcinki linii, na których potencjalnie wpływ radiowy mogą mieć istniejące instalacje GSM-R
+**Wpływ legacy ** - pokazuje odcinki linii, na których potencjalnie wpływ radiowy mogą mieć istniejące instalacje GSM-R.
 
 
 [Powrót na górę strony](#)
