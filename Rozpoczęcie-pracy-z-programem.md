@@ -1,3 +1,3 @@
 # Uruchomienie programu
 
-Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika
+Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika w kroku [Instalacja-programu](../Instalacja-programu)
