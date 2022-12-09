@@ -3,27 +3,27 @@ ww
 ## Rysowanie punktu
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| csc |  |  |
-| lat | 52.10032 || 52°59'38.3"N | Szerokość geograficzna ([Latitude](https://en.wikipedia.org/wiki/Latitude) -90 - +90 (90S - 90N)  |
-| lon |  |  |
+| csc |  | określa punkt  |
+| lat | 52.2297700 lub [52°13′47.0″N](https://dateandtime.info/pl/citycoordinates.php?id=756135) | Szerokość geograficzna ([Latitude](https://en.wikipedia.org/wiki/Latitude)) Przedział: -90 - +90 (90S - 90N)  |
+| lon | 21.0117800 lub [21°00′42.0″E](https://dateandtime.info/pl/citycoordinates.php?id=756135)| Długość geograficzna ([Longitude](https://en.wikipedia.org/wiki/Longitude)) Przedział: -180 - +180 (90W - 90E) |
 
 ## Rysowanie szlaku kolejowego
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| d29 |  |  |
-| km_od |  |  |
-| km_do |  |  |
+| d29 | 1-999 | Numer Linii kolejowej zgodnie z instrukcją D29 ([Id-12](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Id/Id-12__D29__Wykaz_linii_11.07.2022.pdf)) |
+| km_od | -1.303 | Początek pikietażu dla odcinka do wyświetlenia |
+| km_do | 5.432 | Koniec pikietażu dla odcinka do wyświetlenia |
 
 
 ## Rysowanie linii prostej
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| csc1 |  |  |
-| csc2 |  |  |
-| lat1 |  |  |
-| lon1 |  |  |
-| lat2 |  |  |
-| lon2 |  |  |
+| csc1 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | CSC punktu początkowego |
+| csc2 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | CSC punktu końcowego |
+| lat1 | Patrz opis lat [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (szerokość geograficzna) punktu początkowego. lat1,lon1 występują wspólnie. |
+| lon1 | Patrz opis lon [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (długość geograficzna) punktu początkowego. lat1,lon1 występują wspólnie. |
+| lat2 | Patrz opis lat [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (szerokość geograficzna) punktu początkowego. lat2,lon1 występują wspólnie. |
+| lon2 | Patrz opis lon [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (długość geograficzna) punktu początkowego. lat2,lon2 występują wspólnie. |
 
 
 ## Ustawienia kolorów
