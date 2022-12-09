@@ -118,8 +118,8 @@ Możliwe do wyboru są następujące opcje:
 | FDS | wskazuje lokalizacje planowanych FDS | |
 | SILK:Linie | wizualizuje przebieg linii kolejowych | na podstawie danych z systemu SILK |
 | SILK:Posterunki | wizualizuje lokalizacje posterunków kolejowych | na podstawie danych z systemu SILK |
-| [OWN](wiki/OWN---wyświetlanie-danych-własnych) | Wyświetlanie samodzielnie przygotowanych danych | |
-| [Różne](wiki/wizualizacja-danych-pre-przygotowanych) | Wizualizacja innych pre-przygotowanych danych | |
+| [OWN](own-wyświetlanie-danych-własnych) | Wyświetlanie samodzielnie przygotowanych danych | |
+| [Różne](wizualizacja-danych-pre-przygotowanych) | Wizualizacja innych pre-przygotowanych danych | |
 
 
 
