@@ -1,1 +1,1 @@
-yrdy
+(c) by jr.pl
