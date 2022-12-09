@@ -42,3 +42,11 @@ W przypadku monitu o dostępnej aktualizacji danych, w celu pracy na najbardziej
 Uwaga:
 1. Po aktualizacji danych nastąpi ponowne uruchomienie programu.
 1. Do aktualizacji danych potrzebny jest dostęp do sieci Internet w szczególności do strony [https://www.jr.pl/projects/mapa/](https://www.jr.pl/projects/mapa/)
+
+***
+
+# Wymagania techniczne do prawidłowego funkcjonowania aplikacji:
+* Windows 10 lub nowszy
+* Architektura x86, 8GB RAM, 100MB pamięci na dysku
+* Możliwość uruchomienia pliku pmo.exe – wyjątek na antywirusie w razie konieczności
+* Dostęp do Internetu w celu aktualizacji i pobierania danych oraz map podkładowych – bez Internetu program może nie pokazywać map podkładowych i posiada jedynie ostatnio pobrane dane projektowe
