@@ -22,7 +22,7 @@ Do najważniejszych opcji należą:
 * Help
   * Show version - pokazuje aktualne wersje komponentów aplikacji
 
-[[Powrót na górę strony]](#) [Powrót do Pasek menu](#pasek-menu)
+[[Powrót na górę strony]](#) [[Powrót do Pasek menu]](#pasek-menu)
 
 
 # Panel mapy
@@ -43,7 +43,7 @@ Panel mapy składa się z następujących komponentów:
 1. Informacja o licencji wyświetlanego podkładu mapy 
 1. Graficzny wskaźnik [skali](#skala-mapy) na mapie
 
-[[Powrót na górę strony]](#) [Powrót do Panel mapy](#panel-mapy)
+[[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
 
 ## Obszar wizualizacji mapy
@@ -69,7 +69,7 @@ powoduje przesuwanie mapy (opcja pan)
 
 * użycie kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (najczęściej o wartość +/-1)
 
-[[Powrót na górę strony]](#) [Powrót do Panel mapy](#panel-mapy)
+[[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
 
 ## Informacja o wybranym puncie na mapie
@@ -81,7 +81,7 @@ Po wybraniu z [obszaru wizualizacji mapy](#obszar-wizualizacji-mapy) stosownej o
 
 Funkcjonalność ma na celu wskazania przybliżonej numeracji punktu względem danej linii kolejowej. Jest to szczególnie ważne w przypadku korzystania z map podkładowych PKP, które nie zawsze pokazują pikietaż na właściwej linii kolejowej, w szczególności, gdy mapa wskazuje więcej jak jedną linię kolejową.
 
-[[Powrót na górę strony]](#) [Powrót do Panel mapy](#panel-mapy)
+[[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
 
 ## Skala mapy
@@ -94,7 +94,7 @@ Skalę mapy można zmieniać w następujący sposób
 
 Aktualne wskazanie wybranej skali mapy znajduje się w panelu 3 wskazanym na rysunku [Panelu mapy](#panel-mapy)
 
-[[Powrót na górę strony]](#) [Powrót do Panel mapy](#panel-mapy)
+[[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
 
 # Panel konfiguracji mapy
@@ -123,10 +123,10 @@ Możliwe do wyboru są następujące opcje:
 
 
 
-[[Powrót na górę strony]](#) [Powrót do Panel konfiguracji mapy](#panel-konfiguracji-mapy)
+[[Powrót na górę strony]](#) [[Powrót do Panel konfiguracji mapy]](#panel-konfiguracji-mapy)
 
 # Panel danych
 
 W tym miejscu pokazywane są dane o wybranym w [Obszarze wizualizacji mapy](#obszar-wizualizacji-mapy) obiekcie.
 
-[[Powrót na górę strony]](#) [Powrót do Panel danych](#panel-danych)
+[[Powrót na górę strony]](#) [[Powrót do Panel danych]](#panel-danych)
