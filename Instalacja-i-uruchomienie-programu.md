@@ -23,6 +23,8 @@ Należy wpisać właściwe aktualne hasło do uruchomienia aplikacji, które zos
 
 Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji. Opis interfejsu znajduje się na [stronie](wiki/Opis-interfejsu).
 
+**Uwaga! Proces tworzenia wirtualnego środowiska uruchomieniowego wraz z inicjalizacją danych może w zależności od możliwości komputera może zajmować trochę czasu.**
+
 ![image](https://user-images.githubusercontent.com/11916804/206703440-ddbd042b-a57a-47eb-a656-e8826501af50.png)
 
 
