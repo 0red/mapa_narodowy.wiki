@@ -9,9 +9,12 @@
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
 | csc |  | określa punkt  |
+| linia | | numer linii  |
+| d29 | 1-999 | Numer Linii kolejowej zgodnie z instrukcją D29 ([Id-12](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Id/Id-12__D29__Wykaz_linii_11.07.2022.pdf)) |
 | lat | 52.2297700 lub [52°13′47.0″N](https://dateandtime.info/pl/citycoordinates.php?id=756135) | Szerokość geograficzna ([Latitude](https://en.wikipedia.org/wiki/Latitude)) Przedział: -90 - +90 (90S - 90N)  |
 | lon | 21.0117800 lub [21°00′42.0″E](https://dateandtime.info/pl/citycoordinates.php?id=756135)| Długość geograficzna ([Longitude](https://en.wikipedia.org/wiki/Longitude)) Przedział: -180 - +180 (90W - 90E) |
 
+Wymagane wspólne wystąpienie **csc** lub **linia+km**  lub **d29+km** lub **lat+lon**
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
@@ -23,6 +26,7 @@
 | km_od | -1.303 | Początek pikietażu dla odcinka do wyświetlenia |
 | km_do | 5.432 | Koniec pikietażu dla odcinka do wyświetlenia |
 
+Wymagane wspólne wystąpienie **linia+km_od+km_do**  lub **d29+km_od+km_do**
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
@@ -36,6 +40,8 @@
 | lat2 | Patrz opis lat [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (szerokość geograficzna) punktu początkowego. lat2,lon1 występują wspólnie. |
 | lon2 | Patrz opis lon [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (długość geograficzna) punktu początkowego. lat2,lon2 występują wspólnie. |
 
+Wymagane wspólne wystąpienie **csc1+csc2**  lub **lat1+lon1+lat2+lon2** lub **csc1+lat2+lon2** lub **lat1+lon1+csc2**
+
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
@@ -43,15 +49,16 @@
 ## Ustawienia kolorów
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| color |  |  |
+| color | ![red](https://placehold.co/15x15/ff0000/ff0000.png) `red` `#ff0000` | Określa kolor obramowania lub tekstu. Można określić kolejność wyświetlania - w przypadku pojawienia się pola o wyższym priorytecie ten będzie wyświetlany |
 
-Kolejność wyświetlania
+
+Kolejność wyświetlania dla pola **`color`**
 * tempcolor
-* k.temp_color
+* temp_color
 * color2
 * color1
 * color
-* color_etap[_etap]  
+* color_etap[_etap]  FF0000
   - etap 0 ![#ff4d4d](https://placehold.co/15x15/ff4d4d/ff4d4d.png) `#ff4d4d`
   - etap 1 ![green](https://placehold.co/15x15/008000/008000.png) `green` `#008000`
   - etap 2 ![#ff9900](https://placehold.co/15x15/ff9900/ff9900.png) `#ff9900`
@@ -78,14 +85,31 @@ Wartości koloru powinny być zgodne z możliwościami wyświetlania standardy H
 
 
 ## Ustawienia sposobu rysowania
-| Parametr | Wartość | Opis|
-|:----------:|:-------------:|:----|
-| opis |  | Opis pojawiający się w dymku (w html - aby przejść do nowej linii naleźy uzyć `<br/>`) |
-| weight |  | Grubość linii |
-| offset |  | Przesunięcie w punktach - przy liniach równoległych, aby można było obok siebie wyświetlać różne dane |
-| opacity | 0.0-1.0 | Określa poziom preźroczycztości (0 nie widać - 1 całkowicie NIEprzeźroczyste |
-| etap | 0-5 | Wskazuje etap (obsolete) |
+| Parametr | Wartość | Opis [wartość domyślna] | L/P |
+|:----------:|:-------------:|:----|:-:|
+| weight | 3  | Grubość linii [3] | LP  |
+| offset | 2  | Przesunięcie w punktach - przy liniach równoległych, aby można było obok siebie wyświetlać różne dane [2] | L |
+| opacity | 0.0-1.0 | Określa poziom preźroczycztości (0 nie widać - 1 całkowicie NIEprzeźroczyste [0.6] | LP |
+| etap | 0-5 | Wskazuje etap (obsolete) [0] | LP |
+| prefix | _cos | prefiks do wyliczania selektywnego ilości obiektów lub długości linii | LP |
+|dasharray| | kreskowanie linii zgodnie z opisem na [css-tricks](https://css-tricks.com/almanac/properties/s/stroke-dasharray/) lub [W3C](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)  | L|
 
+L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 
+## Standardowe dymki 
+| Parametr | Wartość | Opis [wartość domyślna] | L/P |
+|:----------:|:-------------:|:----|:-:|
+| opis_full | | tekst nadpisywany nad standardowym dymkiem | | LT | 
+| opis | jakiś tekst bez <enter> | Opis pojawiający się w dymku (w html - aby przejść do nowej linii naleźy uzyć `<br/>` zamiast `\n`.) | LPT |
+| permanent | | czy opis ma się pojawiać na stałe (1, true, t) czy też tylko po najechaniu myszką (0, false, f lub puste) | LPT |
+| kamien |   | dodatkowy parametr napisywany w przypadku Kamienia Milowego - pokazywany w dymku| LT  |
+| uwagi |   | dodatkowy pokazywany w dymku [3] | LT |
+
+L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
+
+Dymek dla linii
+![image](https://user-images.githubusercontent.com/11916804/206814738-b2159ad6-f71f-47b7-8b7d-6cfa4eaccaa2.png)
+
+Dyme
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
