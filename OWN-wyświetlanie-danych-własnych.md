@@ -9,12 +9,13 @@
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
 | csc |  | określa punkt  |
-| linia | | numer linii  |
 | d29 | 1-999 | Numer Linii kolejowej zgodnie z instrukcją D29 ([Id-12](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Id/Id-12__D29__Wykaz_linii_11.07.2022.pdf)) |
+| linia | | odpowiednik **d29**  wykorzystywane jak nie występuje **d29** lub jest puste  |
+| lk | | odpowiednik **d29**  wykorzystywane jak nie występuje **d29**, **linia** lub są one puste  |
 | lat | 52.2297700 lub [52°13′47.0″N](https://dateandtime.info/pl/citycoordinates.php?id=756135) | Szerokość geograficzna ([Latitude](https://en.wikipedia.org/wiki/Latitude)) Przedział: -90 - +90 (90S - 90N)  |
 | lon | 21.0117800 lub [21°00′42.0″E](https://dateandtime.info/pl/citycoordinates.php?id=756135)| Długość geograficzna ([Longitude](https://en.wikipedia.org/wiki/Longitude)) Przedział: -180 - +180 (90W - 90E) |
 
-Wymagane wspólne wystąpienie **csc** lub **linia+km**  lub **d29+km** lub **lat+lon**
+Wymagane wspólne wystąpienie **csc** lub **lat+lon** lub **d29+km** lub **linia+km**  lub **lk+km** 
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
