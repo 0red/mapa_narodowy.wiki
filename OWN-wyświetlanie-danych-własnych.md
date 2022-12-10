@@ -25,8 +25,13 @@ Wymagane wspólne wystąpienie **csc** lub **linia+km**  lub **d29+km** lub **la
 | d29 | 1-999 | Numer Linii kolejowej zgodnie z instrukcją D29 ([Id-12](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Id/Id-12__D29__Wykaz_linii_11.07.2022.pdf)) |
 | km_od | -1.303 | Początek pikietażu dla odcinka do wyświetlenia |
 | km_do | 5.432 | Koniec pikietażu dla odcinka do wyświetlenia |
+| km1 | -1.303 | Odpowiednik **km_od**, użyty o ile km_od nie występuje lub ma wartość pustą |
+| km2 | 5.432 | Odpowiednik **km_do**, użyty o ile km_do nie występuje lub ma wartość pustą |
+| linia |  | Odpowiednik **d29**, użyty o ile **d29** nie występuje lub ma wartość pustą |
+| lk |  | Odpowiednik **d29**, użyty o ile **d29** oraz **linia** nie występuje lub mają wartość pustą |
 
-Wymagane wspólne wystąpienie **linia+km_od+km_do**  lub **d29+km_od+km_do**
+
+Wymagane wspólne wystąpienie **linia+km_od(km1)+km_do(km2)**  lub **d29+km_od(km1)+km_do(km2)**
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
@@ -47,10 +52,18 @@ Wymagane wspólne wystąpienie **csc1+csc2**  lub **lat1+lon1+lat2+lon2** lub **
 
 
 ## Ustawienia kolorów
-| Parametr | Wartość | Opis|
-|:----------:|:-------------:|:----|
-| color | ![red](https://placehold.co/15x15/ff0000/ff0000.png) `red` `#ff0000` | Określa kolor obramowania lub tekstu. Można określić kolejność wyświetlania - w przypadku pojawienia się pola o wyższym priorytecie ten będzie wyświetlany |
+| Parametr | Wartość | Opis | LP |
+|:----------:|:-------------:|:----|:---:|
+| color | ![red](https://placehold.co/15x15/ff0000/ff0000.png) `red` `#ff0000` | Określa kolor obramowania lub tekstu. Można określić kolejność wyświetlania - w przypadku pojawienia się pola o wyższym priorytecie ten będzie wyświetlany | LP |
+| fill | | Określa kolor wypełnienia punktu | P |
 
+L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
+
+
+Kolejność wyświetlania dla pola **`fill`**
+* fill
+* fillcolor
+* fill_color
 
 Kolejność wyświetlania dla pola **`color`**
 * tempcolor
@@ -107,9 +120,9 @@ L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 
 L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 
-Dymek dla linii
-![image](https://user-images.githubusercontent.com/11916804/206814738-b2159ad6-f71f-47b7-8b7d-6cfa4eaccaa2.png)
+Przykładowe dymki dla "Template"
+![image](https://user-images.githubusercontent.com/11916804/206819103-2911476c-d0a2-4c98-9fdf-49265a41684b.png)
 
-Dyme
+
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
