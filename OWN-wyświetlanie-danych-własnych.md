@@ -132,14 +132,14 @@ Przykładowe dymki dla "Template"
 Parametr CSC zwyczajowo jest wewnętrznym 5 cyfrowym numerem obiektu, ale na potrzeby niniejszego dokumentu i aplikacji mogą to być dowolne jednoznacznie określone nazwy używane do identyfikacji obiektu - np. numer zgodny z IE-50, oznaczenie nadane w ramach procesu akwizycyjnego (PnB), nazwa obiektu w systemie zarządzania, etc.
 
 Przykłady możliwego użycia w aplikacji (dane przykładowe, nie związane z danymi rzecywistymi):
-* `10032` numer csc
-* `c0000065_LOD_C` nr_or_7_1_36_2
-* `ORx001-110907-XXX-01` nazwa_obiektu (IE50)
-* `DLE1_Rokiciny_701_A` nazwa_obiektu
+* `13032` numer csc
+* `c0005364_LOD_C` nr_or_7_1_36_2
+* `ORx002-210907-XXX-01` nazwa_obiektu (IE50)
+* `DLE1_Rokicinskie_701_A` nazwa_obiektu
 * `LE1CHRASTE1` bsc 
 * `L002_310_Chraste_CZZ` czs_site_name
 * `GSM-R/03/0225/4/18` numer decyzji o pozwoleniu na budowę
-* `50001` numer csc
+* `52001` numer csc
 * `FDS005-Z01937-XXX-01` 
 * `ND Śnieżynka`
 
