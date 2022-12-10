@@ -81,13 +81,8 @@ Kolejność wyświetlania dla pola **`color`**
   - etap 5 ![#e9967a](https://placehold.co/15x15/00bfff/e9967a.png) `#e9967a`
   - etap 6 ![black](https://placehold.co/15x15/000000/000000.png) `black` `#000000`
   - etap 7 ![#00bfff](https://placehold.co/15x15/669900/669900.png) `#669900`
+* ![red](https://placehold.co/15x15/ff0000/ff0000.png) `red` `#ff0000`
 
-
-
-
-- ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `#f03c15`
-- ![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `#c5f015`
-- ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `#1589F0`
 
 Wartości koloru powinny być zgodne z możliwościami wyświetlania standardy HTML. Pomocne mogą być następujące strony:
 * [https://www.w3schools.com/colors/colors_picker.asp](https://www.w3schools.com/colors/colors_picker.asp)
