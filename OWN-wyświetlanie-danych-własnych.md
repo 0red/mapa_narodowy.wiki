@@ -8,7 +8,7 @@
 ## Rysowanie punktu
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| csc |  | określa punkt  |
+| csc |  | określa punkt do wyświetlenia możliwy do jednoznacznego określenia np. 5 cyfrowy numer [CSC](#czym-jest-csc) |
 | d29 | 1-999 | Numer Linii kolejowej zgodnie z instrukcją D29 ([Id-12](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Id/Id-12__D29__Wykaz_linii_11.07.2022.pdf)) |
 | linia | | odpowiednik **d29**  wykorzystywane jak nie występuje **d29** lub jest puste  |
 | lk | | odpowiednik **d29**  wykorzystywane jak nie występuje **d29**, **linia** lub są one puste  |
@@ -39,8 +39,8 @@ Wymagane wspólne wystąpienie **linia+km_od(km1)+km_do(km2)**  lub **d29+km_od(
 ## Rysowanie linii prostej
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
-| csc1 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | CSC punktu początkowego |
-| csc2 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | CSC punktu końcowego |
+| csc1 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | [CSC](#czym-jest-csc) punktu początkowego |
+| csc2 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | [CSC](#czym-jest-csc) punktu końcowego |
 | lat1 | Patrz opis lat [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (szerokość geograficzna) punktu początkowego. lat1,lon1 występują wspólnie. |
 | lon1 | Patrz opis lon [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (długość geograficzna) punktu początkowego. lat1,lon1 występują wspólnie. |
 | lat2 | Patrz opis lat [[Rysowania Punktu](#rysowanie-punktu)] | współrzędne (szerokość geograficzna) punktu początkowego. lat2,lon1 występują wspólnie. |
@@ -127,3 +127,23 @@ Przykładowe dymki dla "Template"
 
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+## Czym jest CSC
+Parametr CSC zwyczajowo jest wewnętrznym 5 cyfrowym numerem obiektu, ale na potrzeby niniejszego dokumentu i aplikacji mogą to być dowolne jednoznacznie określone nazwy używane do identyfikacji obiektu - np. numer zgodny z IE-50, oznaczenie nadane w ramach procesu akwizycyjnego (PnB), nazwa obiektu w systemie zarządzania, etc.
+
+Przykłady możliwego użycia w aplikacji:
+* `10032` numer csc
+* `c0000065_LOD_C` nr_or_7_1_36_2
+* `ORx001-110907-XXX-01` nazwa_obiektu (IE50)
+* `LE1_Rokiciny_501_A` nazwa_obiektu
+* `LE1CHRUSTY1` bsc 
+* `L001_110_Chrusty_Nowe` czs_site_name
+* `GSM-R/13/0325/1/21` numer decyzji o pozwoleniu na budowę
+* `50001` numer csc
+* `FDS025-033937-XXX-01` 
+* `ND Mikołajów`
+
+
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
