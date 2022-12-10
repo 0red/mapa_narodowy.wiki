@@ -61,12 +61,13 @@ Wymagane wspólne wystąpienie **csc1+csc2**  lub **lat1+lon1+lat2+lon2** lub **
 L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 
 
-Kolejność wyświetlania dla pola **`fill`**
+Kolejność przypisywania wartości dla pola **`fill`** (brak przypisania wartości, wartość 0 lub null powoduje próbę przypisania wartości kolejnego pola z listy)
 * fill
 * fillcolor
 * fill_color
+* [brak przypisania koloru wypełnienia]
 
-Kolejność wyświetlania dla pola **`color`**
+Kolejność przypisania dla pola **`color`** (brak przypisania wartości, wartość 0 lub null powoduje próbę przypisania wartości kolejnego pola z listy)
 * tempcolor
 * temp_color
 * color2
