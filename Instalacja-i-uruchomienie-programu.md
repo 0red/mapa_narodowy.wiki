@@ -3,7 +3,7 @@ Instalacja programu MapyJR polega na fizycznym pobraniu wykonywalnego pliku pmo.
 
 W tym celu należy
 
-1. Otrzymać plik aplikacji lub w przypadku braku pobrać ze strony [https://www.jr.pl/projects/mapa/](https://www.jr.pl/projects/mapa/)
+1. Otrzymać plik aplikacji lub w przypadku braku pobrać ze strony [PMO](https://nokia-my.sharepoint.com/:f:/p/jacek_rusin/EnLczoSR_ORPsvO_8a2qehYBW4ReB0bJsTuCTiShfJUi_Q?e=QTnlNf)
 1. Przegrać w dogodne miejsce --> np. na Pulpit (Desktop)
 
 Aplikacja jest gotowa do uruchomienia
