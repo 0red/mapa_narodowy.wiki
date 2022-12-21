@@ -1,9 +1,23 @@
 # Instalacja programu
-Instalacja programu MapyJR polega na fizycznym pobraniu wykonywalnego pliku pmo.exe.
 
 W tym celu należy
 
-1. Otrzymać plik aplikacji lub w przypadku braku pobrać ze strony [PMO](https://nokia-my.sharepoint.com/:f:/p/jacek_rusin/EnLczoSR_ORPsvO_8a2qehYBW4ReB0bJsTuCTiShfJUi_Q?e=QTnlNf)
+## wersja pmo_install.exe
+Instalacja programu MapyJR polega na fizycznym pobraniu instalatora aplikacji (wykonywalnego pliku **pmo_install.exe**).
+1. Otrzymać plik aplikacji instalatora **pmo_install** lub w przypadku braku pobrać ze strony [PMO](https://nokia-my.sharepoint.com/:f:/p/jacek_rusin/EnLczoSR_ORPsvO_8a2qehYBW4ReB0bJsTuCTiShfJUi_Q?e=QTnlNf)
+1. Uruchomić i dokonać instalacji
+
+Aplikacja jest gotowa do uruchomienia
+* w zależności od wybranej opcji na pulpicie pojawia się skrót do aplikacji
+* aplikacja jest dostępna z Menu Start --> PMO Mapy JR
+  * PMO Mapy JR - uruchamiam aplikację
+  * PMO Mapy JR Instrukcja - uruchamia instrukcję (wymagany internet)
+
+
+
+## wersja pmo.exe
+Instalacja programu MapyJR polega na fizycznym pobraniu wykonywalnego pliku **pmo.exe**.
+1. Otrzymać plik aplikacji **pmo.exe** lub w przypadku braku pobrać ze strony [PMO](https://nokia-my.sharepoint.com/:f:/p/jacek_rusin/EnLczoSR_ORPsvO_8a2qehYBW4ReB0bJsTuCTiShfJUi_Q?e=QTnlNf)
 1. Przegrać w dogodne miejsce --> np. na Pulpit (Desktop)
 
 Aplikacja jest gotowa do uruchomienia
@@ -52,3 +66,12 @@ Uwaga:
 * Architektura x86, 8GB RAM, 100MB pamięci na dysku
 * Możliwość uruchomienia pliku pmo.exe – wyjątek na antywirusie w razie konieczności
 * Dostęp do Internetu w celu aktualizacji i pobierania danych oraz map podkładowych – bez Internetu program może nie pokazywać map podkładowych i posiada jedynie ostatnio pobrane dane projektowe
+
+
+***
+
+# Deinstalacja programu
+
+O ile program zainstalowano za pomocą instalatora **pmo_install.exe** program można odinstalować w standardowy sposób dla systemu Windows
+* Start -> Add Remove Programs
+* PMO Mapy JR - uninstall
