@@ -118,7 +118,7 @@ L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 
 Przykładowe dymki dla "Template"
-![image](https://user-images.githubusercontent.com/11916804/206819103-2911476c-d0a2-4c98-9fdf-49265a41684b.png)
+![image](https://user-images.githubusercontent.com/11916804/209343072-ee948f90-aa5a-4aca-80f9-89fe8fbd0298.png)
 
 
 
