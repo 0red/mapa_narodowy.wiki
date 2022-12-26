@@ -67,7 +67,11 @@ powoduje przesuwanie mapy (opcja pan)
   * Zoom in/out - powoduje zmianę [skali mapy](#skala-mapy) o wartość +/-1
   * reload/force reload - powoduje wymuszenie restartu aplikacji
 
+![image](https://user-images.githubusercontent.com/11916804/209555080-38277002-fc2a-40ba-b7d4-ec4df5d5343f.png)
+
+
 * użycie kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (najczęściej o wartość +/-1)
+
 
 [[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
