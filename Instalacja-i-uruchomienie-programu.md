@@ -75,3 +75,29 @@ Uwaga:
 O ile program zainstalowano za pomocą instalatora **pmo_install.exe** program można odinstalować w standardowy sposób dla systemu Windows
 * Start -> Add Remove Programs
 * PMO Mapy JR - uninstall
+
+***
+
+# Możliwe problemy przy uruchomieniu programu
+
+## Potrzeba odblokowania pliku exe.
+
+Po ściągnięciu pliku exe przed jego uruchomieniem może nastąpić potrzeba  jego odblokowania.
+
+1. W tym celu używamy prawy guzik myszki na pliku **pmo.exe** i wybieramy **Properties/Właściwości**
+2. W zakładce General sprawdzamy czy plik je jest zablokowany i ew. odznaczamy właściwość **Unblock/Odblokuj**
+
+![image](https://user-images.githubusercontent.com/11916804/209554065-0bee26b8-e0da-4c13-be7b-5fa41b860bb6.png)
+
+## Problem z antywirusem (np. eSET)
+
+Czasem program antywirusowy uważa aplikację za zagrożenie
+
+1. Wybrać aplikację antywirusa
+2. Sprawdzić czy nie podlega kwarantannie --> jak tak to przywrócić
+3. Ustawić wyjątek dla pmo.exe - podając pełną ścieżkę do **pmo.exe** 
+
+![image](https://user-images.githubusercontent.com/11916804/209554388-bedee39c-f95d-4bb3-a583-0a7de2379361.png)
+
+https://github.com/0red/mapa_narodowy/wiki/Instalacja-i-uruchomienie-programu/_edit#instalacja-programu
+
