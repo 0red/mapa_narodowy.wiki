@@ -22,12 +22,16 @@ Instalacja programu MapyJR polega na fizycznym pobraniu wykonywalnego pliku **pm
 
 Aplikacja jest gotowa do uruchomienia
 
+
+[[Powrót na górę strony]](#)
 ***
 
 # Uruchomienie programu
 
 Należy uruchomić program **pmo.exe** z lokalizacji wybranej przez użytkownika w kroku [Instalacja-programu](Instalacja-i-uruchomienie-programu#instalacja-programu). W tym celu należy uruchomić program klikając ikonkę.
 ![image](https://user-images.githubusercontent.com/11916804/206702740-02219d35-fd9d-43e9-9e1c-f0b92b70175c.png)
+
+W przypadku problemów z uruchomieniem, proszę sprawdzić poniższą [sekcję](#mo%C5%BCliwe-problemy-przy-uruchomieniu-programu).
 
 Po uruchomieniu pojawi się monit o wpisanie hasła. 
 
@@ -41,6 +45,7 @@ Po wpisaniu właściwego hasła nastąpi uruchomienie się aplikacji. Opis inter
 
 ![image](https://user-images.githubusercontent.com/11916804/206703440-ddbd042b-a57a-47eb-a656-e8826501af50.png)
 
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -59,6 +64,9 @@ Uwaga:
 1. Po aktualizacji danych nastąpi ponowne uruchomienie programu.
 1. Do aktualizacji danych potrzebny jest dostęp do sieci Internet w szczególności do strony [https://www.jr.pl/projects/mapa/](https://www.jr.pl/projects/mapa/)
 
+
+[[Powrót na górę strony]](#)
+
 ***
 
 # Wymagania techniczne do prawidłowego funkcjonowania aplikacji:
@@ -67,6 +75,7 @@ Uwaga:
 * Możliwość uruchomienia pliku pmo.exe – wyjątek na antywirusie w razie konieczności
 * Dostęp do Internetu w celu aktualizacji i pobierania danych oraz map podkładowych – bez Internetu program może nie pokazywać map podkładowych i posiada jedynie ostatnio pobrane dane projektowe
 
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -75,6 +84,8 @@ Uwaga:
 O ile program zainstalowano za pomocą instalatora **pmo_install.exe** program można odinstalować w standardowy sposób dla systemu Windows
 * Start -> Add Remove Programs
 * PMO Mapy JR - uninstall
+
+[[Powrót na górę strony]](#)
 
 ***
 
@@ -99,5 +110,5 @@ Czasem program antywirusowy uważa aplikację za zagrożenie
 
 ![image](https://user-images.githubusercontent.com/11916804/209554388-bedee39c-f95d-4bb3-a583-0a7de2379361.png)
 
-https://github.com/0red/mapa_narodowy/wiki/Instalacja-i-uruchomienie-programu/_edit#instalacja-programu
 
+[[Powrót na górę strony]](#)
