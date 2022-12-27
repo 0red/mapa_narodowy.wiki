@@ -77,7 +77,7 @@ powoduje przesuwanie mapy (opcja pan)
 
 
 ## Informacja o wybranym puncie na mapie
-Po wybraniu z [obszaru wizualizacji mapy](#obszar-wizualizacji-mapy) stosownej opcji przy pomocy prawego przycisku myszy aplikacja w [panelu danych](#panel-danych) wskaże następuje **przybliżone** dane o wskazanym punkcie:
+Po wybraniu z [obszaru wizualizacji mapy](#obszar-wizualizacji-mapy) przy pomocy prawego przycisku myszy opcji **Show coordinates**, aplikacja w [panelu danych](#panel-danych) wskaże następuje **przybliżone** dane o wskazanym punkcie:
 
 * dane GPS wybranego punktu na mapie `gps: 52.72963909783717,25.2103700045644` - oznacza dane 52.72963 (N) 25.21037 (E)
 * odległości od najbliższych 5 liniach kolejowych wraz ze wskazaniem 
