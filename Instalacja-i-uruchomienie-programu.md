@@ -112,3 +112,18 @@ Czasem program antywirusowy uważa aplikację za zagrożenie
 
 
 [[Powrót na górę strony]](#)
+
+
+## Dane potrzebne do zgłoszenia problemu
+
+Aby zgłosić problem  
+1. naciśnij [windows] +[pause/break]
+1. naciśnij Copy
+1. Dane prześlij do autora programu
+
+![image](https://user-images.githubusercontent.com/11916804/210088110-63597b21-fbe9-4aa6-b580-5c011e99ecc7.png)
+
+
+
+[[Powrót na górę strony]](#)
+
