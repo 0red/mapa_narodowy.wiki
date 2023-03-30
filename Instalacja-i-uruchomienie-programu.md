@@ -17,7 +17,7 @@ Aplikacja jest gotowa do uruchomienia
 
 ## wersja pmo.exe
 Instalacja programu MapyJR polega na fizycznym pobraniu wykonywalnego pliku **pmo.exe**.
-1. Otrzymać plik aplikacji **pmo.exe** lub w przypadku braku pobrać ze strony [PMO](https://nokia-my.sharepoint.com/:f:/p/jacek_rusin/EnLczoSR_ORPsvO_8a2qehYBW4ReB0bJsTuCTiShfJUi_Q?e=QTnlNf)
+1. Otrzymać plik aplikacji **pmo.exe** lub w przypadku braku pobrać ze strony [programu](http://pmo.jr.pl) (o ile dostępne)
 1. Przegrać w dogodne miejsce --> np. na Pulpit (Desktop)
 
 Aplikacja jest gotowa do uruchomienia
