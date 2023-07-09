@@ -151,3 +151,18 @@ Pokazuje planowane (2021) obiekty z **High Power Solution**.
 
 
 [[Powrót na górę strony]](#)
+
+## Pokazywanie BTSów przypisanych do BSC ##
+![image](https://github.com/0red/mapa_narodowy/assets/11916804/af80a47d-3a86-4f26-9d27-fa823a6b42cd)
+
+* OR per BSC - włącza pokazywanie (niebieska ramka)
+* NPO - włączone pokazuje plany NPO - wyłączone rzeczywiste wpisy w systemie (czerwona ramka)
+* KOLO - pokazuje kolokację (różowa ramka)
+* BEZ - pokazuje OR bez przypisania BSC (różowa ramka)
+* nazwy BSC (zielona ramka)
+
+![image](https://github.com/0red/mapa_narodowy/assets/11916804/9ab9f45f-6033-444c-bd3a-a011269912be)
+W przypadku zaznaczenia żądania liczenia elementów (count) wyświetlane (w ramach wyświetlanych na ekranie) elementów będą przeliczane.
+
+[[Powrót na górę strony]](#)
+
