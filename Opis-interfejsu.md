@@ -93,8 +93,9 @@ Skalę mapy można zmieniać w następujący sposób
 * Użycie [Paska menu](#pasek-menu) oraz wybranie opcji Navigate Zoom In/Zoom Out - powoduje zmianę skali o -/+ 1
 * Użycie prawego przycisku myszy w [Obszarze wizualizacji mapy](#obszar-wizualizacji-mapy) oraz wybranie opcji Navigate Zoom In/Zoom Out - powoduje zmianę skali o -/+ 1
 * użycie kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (zmiana o wartość +/-1)
-* wciśnięcie klawisza <CTRL> podczas użycia kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (zmiana o wartość +/-0.5)
-* wciśnięcie klawisza <ALT> podczas użycia kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (zmiana o wartość +/-0.25)
+* wciśnięcie klawisza **SHIFT** podczas użycia kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (zmiana o wartość +/-0.5)
+* wciśnięcie klawisza **CTRL** podczas użycia kółka (wheel) myszki - powoduje zmianę [skali mapy](#skala-mapy) (zmiana o wartość +/-0.1)
+**Uwaga!!!! Nie używać klawisz ALT podczas używania kółka myszki.**
 
 Aktualne wskazanie wybranej skali mapy znajduje się w panelu 3 wskazanym na rysunku [Panelu mapy](#panel-mapy)
 
