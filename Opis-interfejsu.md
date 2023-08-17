@@ -126,7 +126,9 @@ Możliwe do wyboru są następujące opcje:
 | [OWN](own-wyświetlanie-danych-własnych) | Wyświetlanie samodzielnie przygotowanych danych | |
 | [Różne](wizualizacja-danych-pre-przygotowanych) | Wizualizacja innych pre-przygotowanych danych | |
 
+[Suwak czasu](../../wiki/Wykorzystanie-Suwaka-z-dat%C4%85) służy do wizualizacji danych w przypadku gdy w danych występuje kolumna z datą (YYYY-MM-DD)
 
+Aby wybrać konkretne pole należy najpierw wybrać zakres danych (z możliwych tabel po prawej stronie - OR, FDS, HRF, OWN [dostępna po wybraniu OWN oraz wpisaniu danych [Set]), a następnie wybraniu odpowiedniego pola i nawigowaniu [Suwakiem czasu](../../wiki/Wykorzystanie-Suwaka-z-dat%C4%85) 
 
 [[Powrót na górę strony]](#) [[Powrót do Panel konfiguracji mapy]](#panel-konfiguracji-mapy)
 
