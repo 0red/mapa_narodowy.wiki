@@ -1,5 +1,8 @@
 # Opis możliwość wyświetlania własnych danych
 
+Po pomyślnym utworzeniu danych mogą one być wizualizowane w zależności od wybranego odcinka czasu 
+https://github.com/0red/mapa_narodowy/wiki/Wykorzystanie-Suwaka-z-dat%C4%85
+[a](https://github.com/0red/mapa_narodowy/wiki/Wykorzystanie-Suwaka-z-dat%C4%85)
 
 [[Powrót na górę strony]](#)
 
