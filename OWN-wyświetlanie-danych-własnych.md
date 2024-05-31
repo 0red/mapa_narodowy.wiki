@@ -111,8 +111,8 @@ L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
 ## Standardowe dymki 
 | Parametr | Wartość | Opis [wartość domyślna] | L/P |
 |:----------:|:-------------:|:----|:-:|
-| opis_full | | tekst (w html) nadpisywany nad standardowym dymkiem (aby przejść do nowej linii naleźy uzyć lub `\|` (lub `<br/>`) zamiast `\n`).  | | LT | 
-| opis | jakiś tekst bez <enter> | Opis (w html) pojawiający się w dymku (aby przejść do nowej linii naleźy uzyć lub `\|` (lub `<br/>`) zamiast `\n`). | LPT |
+| opis_full | | tekst (w html) nadpisywany nad standardowym dymkiem (aby przejść do nowej linii naleźy uzyć `\|` (lub `<br/>`) zamiast `\n`).  | | LT | 
+| opis | jakiś tekst bez <enter> | Opis (w html) pojawiający się w dymku (aby przejść do nowej linii naleźy uzyć `\|` (lub `<br/>`) zamiast `\n`). | LPT |
 | permanent | | czy opis ma się pojawiać na stałe (1, true, t) czy też tylko po najechaniu myszką (0, false, f lub puste) | LPT |
 | kamien |   | dodatkowy parametr napisywany w przypadku Kamienia Milowego - pokazywany w dymku| LT  |
 | uwagi |   | dodatkowy pokazywany w dymku [3] | LT |
