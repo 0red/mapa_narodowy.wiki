@@ -7,6 +7,19 @@ Po pomyślnym utworzeniu danych mogą one być wizualizowane w zależności od w
 
 # Możliwe parametry
 
+## Pola daty
+Obsługiwane są następujące formaty dat:
+1. YYYY-MM-dd
+1. YYYY.MM.dd
+1. YYYY/MM/dd
+1. dd.mm.YYYY
+1. dd-mm-YYYY
+1. dd/mm/YYYY
+1. mm/dd/YYYY (wymaga zaznaczenia pola US date)
+
+
+
+
 ## Rysowanie punktu
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
