@@ -51,7 +51,7 @@ Wymagane wspólne wystąpienie **linia+km_od(km1)+km_do(km2)**  lub **d29+km_od(
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
 
-## Rysowanie linii prostej
+## Rysowanie linii prostej1
 | Parametr | Wartość | Opis|
 |:----------:|:-------------:|:----|
 | csc1 | Patrz opis csc [[Rysowania Punktu](#rysowanie-punktu)] | [CSC](#czym-jest-csc) punktu początkowego |
@@ -65,6 +65,59 @@ Wymagane wspólne wystąpienie **csc1+csc2**  lub **lat1+lon1+lat2+lon2** lub **
 
 
 [[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+
+## Rysowanie linii prostej2 lub krzywej
+
+Do narysowania linii prostej lub krzywej można uzyć tez formatu z przecinkie i pól path oraz curve
+
+| Parametr | Wartość | Opis|
+|:----------:|:-------------:|:----|
+| path | lista punktów oddzielonych przecinkiem | **path** rysuje odcinki prostych<br>dla określenia lokalizacji punktów można używać następujących wartośći:<br><ul><li>[CSC](#czym-jest-csc) punktu początkowego </li><li>lat lon</li><li>nazwa petli ion np. AGR_01</li></ul> |
+| curve| lista punktów oddzielonych przecinkiem | **curve** rysuje krzywą<br>dla określenia lokalizacji punktów można używać następujących wartośći:<br><ul><li>[CSC](#czym-jest-csc) punktu początkowego </li><li>lat lon</li><li>nazwa petli ion np. AGR_01</li></ul> |
+| reverse | 0/1| odwraca kolejność węzłów wyświetlania krzywaj |
+| opacity<br>fill<br>color<br>[dasharray](https://developer.mozilla.org/en-US/docs/Web/CSS/stroke-dasharray) | | możliwe inne parametry zgodnie z zasadą [ich działania](#ustawienia-sposobu-rysowania) |
+| path_text | dodaje tekst do linii opisane w path | Istnieje możliwość customizowania krzywej zgodnie, która bazuje na lista parametrów poniżej |
+| curve_text | dodaje tekst do krzywej opisane w curve | Istnieje możliwość customizowania krzywej zgodnie, która bazuje na lista parametrów poniżej |
+
+**curve_text** oraz **path_text** może mieć następujący format rozszerzony: [text] **||** [opcje]
+
+dostępne opcje wyświetlania tekstu nad linią [https://github.com/makinacorpus/Leaflet.TextPath/] 
+
+| Parametr | Wartość | Opis|
+|:----------:|:-------------:|:----|
+| repeat |  | czy tekst ma być powtarzany |
+| center |  | czy tekst ma być centrowany |
+| below  |  | czy tekst ma być wyślwietlany pod linią |
+| flip   |  | czy tekst ma być odwrócony - przydatne jak linia biegnie odwrócona |
+| offset | 15 (liczba) | określa punkt przesunięcia rozpoczęcia textu |
+| orientation | 15 (liczba) | kąt obrócenia tesktu |
+| orientation | right | places text at right angles to the line. |
+| <dowolny atrybut> | <wartość> | ustawia dowolny atrybut np: |
+| fill | <kolor> | ustawia kolor |
+| size | <10> | ustawia wielkość |
+| opacity | <10> | ustawia przeźroczystość  |
+| dy | <10> | ustawia przesnięcie (nad -/ pod +)  |
+
+
+
+
+przykład zastosowania:
+
+| Parametr | Wartość | Opis|
+|:----------:|:--------------|:----|
+| curve |  10779,10753,10002,10009 | rysuje krzywą między punktami
+| curve |  AGR_01 | rysuje krzywą zgodnie z przebiegiem AGR_01
+| curve | 52.13306655935828 21.21135506306446,52.05249047600099 20.99613327451125,52.15097600306916 20.820385976681486,52.255339294085786 21.01020678859524 | rysuje krzywą między punktami
+| curve | AGR_01,52.13306655935828 21.21135506306446,52.05249047600099 20.99613327451125,52.15097600306916 20.820385976681486,52.255339294085786 21.01020678859524,10009 | rysuje krzywą między punktami AGR_01 potem 3 wskazanymi i kończy na OR10009
+| curve_text| AGR_01||center|flip|size:15px| pokaże "AGR_01" wyntrowany, odwrócony o wielkości 15 pikseli
+
+można dokonywać miks
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+
+
 
 
 ## Ustawienia kolorów
