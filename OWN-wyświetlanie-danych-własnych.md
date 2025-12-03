@@ -169,12 +169,38 @@ Wartości koloru powinny być zgodne z możliwościami wyświetlania standardy H
 | offset | 2  | Przesunięcie w punktach - przy liniach równoległych, aby można było obok siebie wyświetlać różne dane [2] | L |
 | opacity | 0.0-1.0 | Określa poziom preźroczycztości (0 nie widać - 1 całkowicie NIEprzeźroczyste [0.6] | LP |
 | etap | 0-5 | Wskazuje etap (obsolete) [0] | LP |
-| prefix | _cos | prefiks do wyliczania selektywnego ilości obiektów lub długości linii | LP |
+| prefix | _cos cos1| prefiks do wyliczania selektywnego ilości obiektów lub długości linii. w przykładzie **_cos **dołącza się do standardowego prefiksu obiektu (np. z or na or_cos), natomiast **cos1** spowoduje dodanie licznika o nazwie cos1. Prefiksy należy oddzielać spacją. Parametr niezależny od [[_layer_]](#warstwy), który odpowiada za grupowanie wyświetlania grup obiektów.| LP |
 |dasharray| | kreskowanie linii zgodnie z opisem na [css-tricks](https://css-tricks.com/almanac/properties/s/stroke-dasharray/) lub [W3C](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)  | L|
 
-L - dotyczy Linii, P - dotyczy Punktu, T - dotyczy dymku (Tooltip)
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+## Warstwy
+
+| Parametr | Wartość | Opis|
+|:----------:|:--------------|:----|
+| layer |  warstwa1,warstwa2| przypisuje dany obiekt - punkt linię krzywą do warstwy i umożliwia grupowanie wyświetlania/ukrywania grupy obiektów.|
+
+Przykład:
+
+| layer             | d29 | km_od  | km_do   | color   |
+| ----------------- | --- | ------ | ------- | ------- |
+| warstwa1,warstwa2 | 4   | 5.344  | 245.444 | red     |
+| warstwa1          | 3   | 51.344 | 235.444 | #66ff33 |
+<img width="434" height="313" alt="image" src="https://github.com/user-attachments/assets/0e1d0694-70ea-4fea-b2bd-49dbddfa15fb" />
+
+**Uwaga: **
+
+1. W przypadku przypisanie obiektu do wielu warstw należy pamiętać, iż wyłączając warstwę wyłącza się obiekty także z innych warstw. Zaleca się początkowo wyłączenie wszystkich warstw i włączanie tych które chce się zobaczyć.
+2. parametr _layer _działa niezależnie od [[_prefix_]](#ustawienia-sposobu-rysowania).
+
+[[Powrót na górę strony]](#) [[Powrót do listy parametrów]](#mo%C5%BCliwe-parametry)
+
+
+
 
 ## Standardowe dymki 
+
 | Parametr | Wartość | Opis [wartość domyślna] | L/P |
 |:----------:|:-------------:|:----|:-:|
 | opis_full | | tekst (w html) nadpisywany nad standardowym dymkiem (aby przejść do nowej linii naleźy uzyć `\|` (lub `<br/>`) zamiast `\n`).  | | LT | 
