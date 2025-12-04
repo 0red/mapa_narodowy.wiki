@@ -14,7 +14,7 @@ Do najważniejszych opcji należą:
   * Exit Application - wyjście z programu (zamknięcie aplikacji)
 * Update 
   * Reload - ponownie uruchamia aplikację
-  * Perform Update and restart - wymusza próbę [wyszukania aktualizacji danych aplikacji](wiki/Instalacja-i-uruchomienie-programu#aktualizacja-danych) oraz w przypadku pomyślnego uaktualnienia **ponownie uruchamia aplikację**
+  * Perform Update and restart - wymusza próbę [wyszukania aktualizacji danych aplikacji](../Instalacja-i-uruchomienie-programu#aktualizacja-danych) oraz w przypadku pomyślnego uaktualnienia **ponownie uruchamia aplikację**
   * Restart without update - ponownie uruchamia aplikację bez pobranych aktualizacji
   * delete files and exit - kasuje plik aktualizacji i zamyka aplikację
 * Navigate
@@ -34,9 +34,9 @@ Panel mapy składa się z następujących komponentów:
 1. [Obszar wizualizacji mapy](#obszar-wizualizacji-mapy) wraz z danymi dodatkowymi
 1. Panel zmiany [skali mapy](#skala-mapy) (zoom)
 1. Wskaźnik aktualnej [skali mapy](#skala-mapy)
-1. Panel wyszukiwania
+1. [Panel wyszukiwania](#wyszukiwanie-danych-programu-4)
 1. Panel wyboru warstw podkładowych
-1. Panel zewnętrznej geolokacji
+1. [Panel zewnętrznej geolokacji](#wyszukiwanie-zewnetrzne-6)
 1. Panel rysowania
 1. Panel miarki
 1. Panel zrzutu ekranu
@@ -101,6 +101,36 @@ Aktualne wskazanie wybranej skali mapy znajduje się w panelu 3 wskazanym na rys
 
 [[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
+## Wyszukiwanie danych
+Program umożliwia wyszukiwanie zarówno [danych zawartych w programie (4)](#wyszukiwanie-danych-programu-4) jak i ze [źródła zewnętrznego (6)](#wyszukiwanie-zewnetrzne-6) tzw. geolokacja oferowana przez społeczność OSM (Open Street Map)
+### wyszukiwanie danych programu (4)
+Program umożliwia wyszukiwanie i wizualizację danych które posiada.
+Zasadniczo używa się [_csc_](../OWN-wyświetlanie-danych-własnych#czym-jest-csc) lub opisowej nazwy zgodnej z danymi programu
+
+dodatkowo jest też możliwość następującej składni:
+1) lk 4 - pokaże linię kolejową nr 4 (
+1) lk 2,6,7 - pokaże linie kolejowe nr 2,6 oraz 7
+1) Lk 126 km 5.77 - punkt o pikietażu km 5.77 na linii 126 oraz współrzędne gps (dane estymowane)
+1) lk 2 km 63.345 78 - pokazuje odcinek linii 2 (LK2) od km 63.345 and km 78 (dane estymowane)
+1) CWE_218_30.945 - pokazuje odcinek certyfikacyjny zaczynający się w km 30.945 linii 218 (wraz z OR i stanem kabla na linii)
+1) CWE_218_30.945_qos lub CWE_218_30.945_cov - patrz wyżej wraz ze wszystkimi OR wymaganymi dla QoS (_qos) lub zasięgu (_cov)
+
+zamiast "lk" można użyć słowa "linia"
+
+Program nie uzna wpisania współrzędnych - aby wykorzystać współrzędne należy skorzystać z [panelu (6)]()
+
+Wyszukane dane można potem znaleźć i wizualizować na panelu [warstw danych własnych (OWN)](../OWN-wyświetlanie-danych-własnych#warstwy).
+
+Aby usunąć wyszukiwanie z ekranu mapy należy ponownie wybrać opcję wyszukiwania i wyszukać bez podania napisu/nazwy lub wybrać opcję Clear Search w panelu [warstw danych własnych (OWN)](../OWN-wyświetlanie-danych-własnych#warstwy).
+
+
+### wyszukiwanie zewnętrzne (6)
+należy wpisać dane które potrafi rozpoznać geokoder OSM np.
+1) Rodziny Hiszpańskich 8
+2) 52.18114,21.0070999
+
+
+[[Powrót na górę strony]](#) [[Powrót do Panel mapy]](#panel-mapy)
 
 # Panel konfiguracji mapy
 
@@ -108,7 +138,7 @@ Służy do wyboru podstawowych wyświetlanych opcji w [Obszarze wizualizacji map
 
 Możliwe do wyboru są następujące opcje:
 
- **Clear ALL** służy do szybkiego wyłączania wszystkich wyświetlanych opcji.
+ **Clear ALL** służy do szybkiego wyłączania wszystkich wyświetlanych opcji (także związanych z wyszukiwaniem oraz [_warstwami_](OWN-wyswietlanie-danych-wlasnych#warstwy))
 
 | Ustawienie| Opis | Uwaga |
 |:----------:|:-------------|:----|
@@ -123,12 +153,12 @@ Możliwe do wyboru są następujące opcje:
 | FDS | wskazuje lokalizacje planowanych FDS | |
 | SILK:Linie | wizualizuje przebieg linii kolejowych | na podstawie danych z systemu SILK |
 | SILK:Posterunki | wizualizuje lokalizacje posterunków kolejowych | na podstawie danych z systemu SILK |
-| [OWN](own-wyświetlanie-danych-własnych) | Wyświetlanie samodzielnie przygotowanych danych | |
-| [Różne](wizualizacja-danych-pre-przygotowanych) | Wizualizacja innych pre-przygotowanych danych | |
+| [OWN](../own-wyświetlanie-danych-własnych) | Wyświetlanie danych własnych (tzw. OWN - dane samodzielnie przygotowane przez użytkownika) | |
+| [Różne](../wizualizacja-danych-pre-przygotowanych) | Wizualizacja innych pre-przygotowanych danych | |
 
-[Suwak czasu](../../wiki/Wykorzystanie-Suwaka-z-dat%C4%85) służy do wizualizacji danych w przypadku gdy w danych występuje kolumna z datą (YYYY-MM-DD)
+[Suwak czasu](../Wykorzystanie-Suwaka-z-dat%C4%85) służy do wizualizacji danych w przypadku gdy w danych występuje kolumna z datą (YYYY-MM-DD)
 
-Aby wybrać konkretne pole należy najpierw wybrać zakres danych (z możliwych tabel po prawej stronie - OR, FDS, HRF, OWN [dostępna po wybraniu OWN oraz wpisaniu danych [Set]), a następnie wybraniu odpowiedniego pola i nawigowaniu [Suwakiem czasu](../../wiki/Wykorzystanie-Suwaka-z-dat%C4%85) 
+Aby wybrać konkretne pole należy najpierw wybrać zakres danych (z możliwych tabel po prawej stronie - OR, FDS, HRF, OWN [dostępna po wybraniu OWN oraz wpisaniu danych [Set]), a następnie wybraniu odpowiedniego pola i nawigowaniu [Suwakiem czasu](../Wykorzystanie-Suwaka-z-dat%C4%85) 
 
 [[Powrót na górę strony]](#) [[Powrót do Panel konfiguracji mapy]](#panel-konfiguracji-mapy)
 
