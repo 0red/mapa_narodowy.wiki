@@ -187,7 +187,10 @@ Przykład:
 | ----------------- | --- | ------ | ------- | ------- |
 | warstwa1,warstwa2 | 4   | 5.344  | 245.444 | red     |
 | warstwa1          | 3   | 51.344 | 235.444 | #66ff33 |
-<img width="434" height="313" alt="image" src="https://github.com/user-attachments/assets/0e1d0694-70ea-4fea-b2bd-49dbddfa15fb" />
+<img width="425" height="312" alt="image" src="https://github.com/user-attachments/assets/ceda43d7-cb2b-44ad-9e96-502ce3856187" />
+
+Opcje Delete all/Enable all/Disable all/Toggle all odpowiednio kasują/włączają wszystkie/wyłączają wszystkie/zmieniają status wszystkich warstw.
+Opcja Clear Search - powoduje skasowanie wyświetlania obiektu wyszukanego opcją search (analogicznie można to zrobić wyszukując pusty obiekt) - aby usunąć wyszukiwanie z listy warstw należy wybrać Delete all lub Clear all
 
 **Uwaga: **
 
